@@ -7,7 +7,8 @@ People always ask what is the difference between the two.
 Ssharpen is a calculator. It also sets the mesh up for hard surface modelling. 
 In short. Ssharpen
 
-    -goes into edit mode unhides the mesh and deselects all. selects sharps edges via select >> sharp edges.
+    -goes into edit mode unhides the mesh and deselects all. 
+          selects sharps edges via select >> sharp edges.
     -edges are marked with bevel,sharp,crease
     -autosmooth is activated at a 60 degree angle
 
